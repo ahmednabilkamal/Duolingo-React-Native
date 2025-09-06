@@ -21,12 +21,15 @@ Make sure you have the following installed:
    cd Duolingo
 
 2. **Install Dependencies**
+   ```bash
    npm install
 
-3. **Install iOS Pods**
+4. **Install iOS Pods**
+   ```bash
    cd ios/ pod install
 
-4. **Run the apps**
+5. **Run the apps**
+   ```bash
    run android command: npx react-native run-android
    run ios command    : npx react-native run-ios
 

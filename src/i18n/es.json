@@ -1,0 +1,20 @@
+{
+  "translation": {
+    "startLesson": "Iniciar Lección",
+    "pause": "Pausa",
+    "resume": "Reanudar",
+    "correct": "¡Correcto!",
+    "incorrect": "Incorrecto",
+    "explanation": "Explicación",
+    "lessonComplete": "¡Lección Completada!",
+    "xpEarned": "XP Ganados",
+    "streak": "Racha",
+    "restart": "Reiniciar Lección",
+    "estimatedTime": "Tiempo estimado: 5 min",
+    "audioFallback": "Audio no disponible; mostrando texto.",
+    "submit": "Enviar",
+    "errorLoadingLesson": "Error al cargar la lección. Por favor, inténtalo de nuevo.",
+    "changeLanguage": "Cambiar Idioma",
+    "dragWhenDone": "Arrastra para emparejar; envía cuando hayas terminado"
+  }
+}

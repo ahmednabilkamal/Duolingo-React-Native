@@ -1,0 +1,20 @@
+{
+  "translation": {
+    "startLesson": "Start Lesson",
+    "pause": "Pause",
+    "resume": "Resume",
+    "correct": "Correct!",
+    "incorrect": "Incorrect",
+    "explanation": "Explanation",
+    "lessonComplete": "Lesson Complete!",
+    "xpEarned": "XP Earned",
+    "streak": "Streak",
+    "restart": "Restart Lesson",
+    "estimatedTime": "Estimated time: 5 min",
+    "audioFallback": "Audio not available; showing text prompt.",
+    "submit": "Submit",
+    "errorLoadingLesson": "Error loading lesson. Please try again.",
+    "changeLanguage": "Change Language",
+    "dragWhenDone": "Drag to match; submit when done"
+  }
+}
